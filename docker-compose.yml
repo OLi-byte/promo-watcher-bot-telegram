@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  telegram-bot:
+    build: .
+    container_name: telegram-bot
+    volumes:
+      - telegram-bot-session:/app/session_data
+    env_file:
+      - .env
+    tty: true      # Permite interação na primeira vez
+    stdin_open: true
+    restart: unless-stopped
+
+volumes:
+  telegram-bot-session:

@@ -1,0 +1,53 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+env/
+.venv/
+
+# --- Virtual environment (qualquer nome) ---
+ENV/
+env*/
+venv*/
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Logs ---
+*.log
+logs/
+log/
+
+# --- Environment / credenciais ---
+*.env
+.env.*
+secrets.json
+
+# --- Docker ---
+# Nada de volumes no git
+*/session_data/
+session_data/
+docker-data/
+data/
+# Arquivos temporários de containers
+*.pid
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Testes ---
+.coverage
+htmlcov/
+.cache/
+pytest_cache/
